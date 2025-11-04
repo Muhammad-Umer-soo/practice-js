@@ -49,9 +49,9 @@ var year = prompt(
   "Apni padaesh ka saal darj karo mein apko bataoon ga ky ap mard ban chuky ho ya nhi"
 );
 year = 2025 - parseInt(year);
-// console.log(year);
+var result = document.getElementById("result");
 if (year >= 18) {
-  console.log("You are GAYYYY😂😂");
+  result.textContent = "You are GAYYYY😂😂";
 } else {
-  console.log("You are GAYYYY😂😂");
+  result.textContent = "You are GAYYYY😂😂";
 }
