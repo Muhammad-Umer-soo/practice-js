@@ -46,12 +46,13 @@
 // }
 
 var year = prompt(
-  "Apni padaesh ka saal darj karo mein apko bataoon ga ky ap mard ban chuky ho ya nhi"
+  "Enter your Birth year"
 );
 year = 2025 - parseInt(year);
 var result = document.getElementById("result");
 if (year >= 18) {
-  result.textContent = "You are GAYYYY😂😂";
+  result.textContent = "You are Adult";
 } else {
-  result.textContent = "You are GAYYYY😂😂";
+  result.textContent = "You are not Adult";
 }
+
